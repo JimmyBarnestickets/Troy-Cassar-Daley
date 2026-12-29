@@ -1,0 +1,43 @@
+
+.tickets {
+  background: #17120e;
+  color: white;
+  text-align: center;
+}
+
+.ticket-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 850px;
+  margin: 40px auto;
+}
+
+.ticket-card {
+  background: #30251d;
+  padding: 20px;
+  border: 1px solid #a88658;
+}
+
+.ticket-card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.ticket-card h3 {
+  margin: 20px 0 8px;
+  font-size: 27px;
+}
+
+.ticket-price {
+  color: #d5aa65;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+@media(max-width:650px) {
+  .ticket-grid {
+    grid-template-columns: 1fr;
+  }
+}
