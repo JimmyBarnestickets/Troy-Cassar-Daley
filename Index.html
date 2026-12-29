@@ -1,1 +1,393 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Troy Cassar-Daley | Country Music</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #f4efe6;
+  color: #241b15;
+}
+
+header {
+  background: #17120e;
+  color: white;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 22px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+}
+
+nav a:hover {
+  color: #d5aa65;
+}
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(0,0,0,.85), rgba(0,0,0,.2)),
+    url("https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=1800")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 8vw, 85px);
+  line-height: 1;
+  margin: 20px 0;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 25px;
+  background: #a64f32;
+  color: white;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+section {
+  padding: 85px 8%;
+}
+
+h2 {
+  font-size: 45px;
+  margin: 12px 0 25px;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  min-height: 350px;
+  object-fit: cover;
+}
+
+.about p {
+  color: #75695e;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.music {
+  background: #211a15;
+  color: white;
+  text-align: center;
+}
+
+.albums {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.album {
+  background: #35291f;
+  padding: 15px;
+  text-align: left;
+}
+
+.album img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.album h3 {
+  margin-top: 15px;
+  font-size: 21px;
+  font-weight: normal;
+}
+
+.album p {
+  color: #c7a77a;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.events {
+  background: #e9e0d3;
+}
+
+.event {
+  border-bottom: 1px solid #c8b9a6;
+  padding: 25px 0;
+}
+
+.event h3 {
+  font-size: 22px;
+}
+
+.event p {
+  color: #75695e;
+  margin-top: 8px;
+}
+
+.quote {
+  background: #241a13;
+  color: white;
+  text-align: center;
+}
+
+.quote h2 {
+  font-style: italic;
+  font-size: 35px;
+}
+
+.contact {
+  background: #f4efe6;
+  text-align: center;
+}
+
+.contact p {
+  color: #75695e;
+  margin: 15px;
+}
+
+footer {
+  background: #17120e;
+  color: #c7b9a9;
+  text-align: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+}
+
+@media(max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 7px;
+    font-size: 11px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .albums {
+    grid-template-columns: 1fr;
+  }
+
+  h2 {
+    font-size: 35px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">TROY CASSAR-DALEY</div>
+
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#music">MUSIC</a>
+    <a href="#events">EVENTS</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p>AUSTRALIAN COUNTRY MUSIC</p>
+
+    <h1>Country Roots.<br>Timeless Stories.</h1>
+
+    <p>
+      Discover the music, journey and storytelling
+      of Troy Cassar-Daley.
+    </p>
+
+    <a href="#music" class="btn">Explore Music</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+
+    <img
+      src="https://images.unsplash.com/photo-1500640877-2f8e8a3a6f9d?w=900"
+      alt="Portrait placeholder"
+    >
+
+    <div>
+      <p>MEET THE ARTIST</p>
+
+      <h2>About Troy</h2>
+
+      <p>
+        Troy Cassar-Daley is an acclaimed Australian
+        country music singer-songwriter celebrated
+        for his distinctive voice and heartfelt songs.
+      </p>
+
+      <p>
+        Explore his musical journey, recordings,
+        performances and contribution to Australian
+        country music.
+      </p>
+
+      <a
+        href="https://troycassardaley.com.au/"
+        class="btn"
+        target="_blank"
+        rel="noopener"
+      >
+        Official Website
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="music" id="music">
+  <p>DISCOVER THE MUSIC</p>
+  <h2>Albums & Songs</h2>
+
+  <div class="albums">
+
+    <div class="album">
+      <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600" alt="Concert lights">
+      <h3>Music Collection</h3>
+      <p>COUNTRY MUSIC</p>
+    </div>
+
+    <div class="album">
+      <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600" alt="Recording studio">
+      <h3>Studio Sessions</h3>
+      <p>RECORDINGS</p>
+    </div>
+
+    <div class="album">
+      <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600" alt="Live concert">
+      <h3>Live Performances</h3>
+      <p>ON THE ROAD</p>
+    </div>
+
+  </div>
+
+  <a
+    href="https://open.spotify.com/search/Troy%20Cassar-Daley"
+    class="btn"
+    target="_blank"
+    rel="noopener"
+  >
+    Listen on Spotify
+  </a>
+</section>
+
+<section class="events" id="events">
+  <p>LIVE MUSIC</p>
+  <h2>Upcoming Events</h2>
+
+  <div class="event">
+    <h3>Tour Announcements</h3>
+    <p>Discover upcoming performances and appearances.</p>
+  </div>
+
+  <div class="event">
+    <h3>Live Shows</h3>
+    <p>Check official channels for confirmed event dates.</p>
+  </div>
+
+  <a
+    href="https://troycassardaley.com.au/"
+    class="btn"
+    target="_blank"
+    rel="noopener"
+  >
+    View Official Updates
+  </a>
+</section>
+
+<section class="quote">
+  <h2>Music. Memories. Stories.</h2>
+  <p>Celebrating the spirit of Australian country music.</p>
+</section>
+
+<section class="contact" id="contact">
+  <p>STAY CONNECTED</p>
+  <h2>Follow the Journey</h2>
+
+  <p>
+    Visit the official website for news,
+    music and announcements.
+  </p>
+
+  <a
+    href="https://troycassardaley.com.au/"
+    class="btn"
+    target="_blank"
+    rel="noopener"
+  >
+    Visit Official Website
+  </a>
+</section>
+
+<footer>
+  <p>
+    © 2026 Independent Troy Cassar-Daley Fan Tribute.
+    Not an official artist website.
+  </p>
+</footer>
+
+</body>
+</html>
+
